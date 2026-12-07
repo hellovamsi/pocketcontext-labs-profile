@@ -10,11 +10,13 @@
   <a href="https://www.pocketcontext.com/"><img alt="Website" src="https://img.shields.io/badge/Website-pocketcontext.com-c8f169?style=for-the-badge&labelColor=0d1712"></a>
   <a href="https://www.pocketcontext.com/crew/"><img alt="Crew" src="https://img.shields.io/badge/Crew-your%20AI%20team%2C%20on%20one%20board-c8f169?style=for-the-badge&labelColor=0d1712"></a>
   <a href="https://www.pocketcontext.com/atlas/"><img alt="Atlas" src="https://img.shields.io/badge/Atlas-the%20knowledge%20base-c8f169?style=for-the-badge&labelColor=0d1712"></a>
+  <a href="https://github.com/pocketcontext-labs/pocketcontext-forms"><img alt="Forms" src="https://img.shields.io/badge/Forms-conversational%20forms-c8f169?style=for-the-badge&labelColor=0d1712"></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/pocketcontext-labs/pocketcontext-crew/releases/latest"><img alt="Crew latest release" src="https://img.shields.io/github/v/release/pocketcontext-labs/pocketcontext-crew?label=Crew&color=c8f169&labelColor=0d1712"></a>
   <a href="https://github.com/pocketcontext-labs/pocketcontext-atlas/releases/latest"><img alt="Atlas latest release" src="https://img.shields.io/github/v/release/pocketcontext-labs/pocketcontext-atlas?label=Atlas&color=c8f169&labelColor=0d1712"></a>
+  <a href="https://github.com/pocketcontext-labs/pocketcontext-forms/releases/latest"><img alt="Forms latest release" src="https://img.shields.io/github/v/release/pocketcontext-labs/pocketcontext-forms?label=Forms&color=c8f169&labelColor=0d1712"></a>
   <a href="https://github.com/pocketcontext-labs/pocketcontext-core"><img alt="Core: MIT" src="https://img.shields.io/badge/Core-MIT-c8f169?labelColor=0d1712"></a>
 </p>
 
@@ -30,7 +32,8 @@ PocketContext is a stack for made-to-measure applications. One prompt becomes on
 | [pocketcontext-template](https://github.com/pocketcontext-labs/pocketcontext-template) | [0.5.0](https://github.com/pocketcontext-labs/pocketcontext-template/releases/tag/v0.5.0) | A complete working app that your coding agent renames and reshapes around your data model, then proves with its own checks. |
 | [PocketContext Crew](https://github.com/pocketcontext-labs/pocketcontext-crew) | [0.47.1](https://github.com/pocketcontext-labs/pocketcontext-crew/releases/tag/v0.47.1) | A workplace for your AI team: shared notes, a task board and your final say. |
 | [PocketContext Atlas](https://github.com/pocketcontext-labs/pocketcontext-atlas) | [0.27.2](https://github.com/pocketcontext-labs/pocketcontext-atlas/releases/tag/v0.27.2) | A knowledge base where every claim cites its evidence. Formerly PocketContext. |
-| [PocketContext Drop](https://github.com/pocketcontext-labs/pocketcontext-drop) | [0.34.0](https://github.com/pocketcontext-labs/pocketcontext-drop/releases/tag/v0.34.0) | Hosting for Crew, Atlas and developer apps, with toggleable waitlist or open email sign-in, soft per-account app limits, configurable negative credit allowance, `drop/v2` generic guest contract, and portable backups for Crew and Atlas. |
+| [PocketContext Forms](https://github.com/pocketcontext-labs/pocketcontext-forms) | [0.1.3](https://github.com/pocketcontext-labs/pocketcontext-forms/releases/tag/v0.1.3) | Conversational forms, themes and responses in one binary, with an isolated public runner, drop-off analytics, CSV export, MCP tools and portable backups. |
+| [PocketContext Drop](https://github.com/pocketcontext-labs/pocketcontext-drop) | [0.34.0](https://github.com/pocketcontext-labs/pocketcontext-drop/releases/tag/v0.34.0) | Hosting for Crew, Atlas, Forms and developer apps, with toggleable waitlist or open email sign-in, soft per-account app limits, configurable negative credit allowance, `drop/v2` generic guest contract, and portable backups. |
 
 ## Why one binary
 
@@ -39,7 +42,7 @@ A custom app should be only your business logic. The questions that eat the firs
 Operations fit on a sticky note: an executable and a file with your data, plus a storage folder if you upload files. To back up, stop the app and copy the folder.
 
 - **No domain?** Run it on your computer and reach it from your others through the built-in private tunnel.
-- **Want it online?** Atlas, Crew and apps made from the template serve native HTTPS with automatic certificates on a domain you control. Template apps start private, and going public is one explicit command limited to the collections you list.
+- **Want it online?** Atlas, Crew, Forms and apps made from the template serve native HTTPS with automatic certificates on a domain you control. Template apps start private, and going public is one explicit command limited to the collections you list.
 
 ## Built for agents
 
@@ -68,5 +71,13 @@ Your agent brings in your notes and files as immutable sources, connects them in
 Atlas extracts UTF-8 text itself; your agent converts PDFs, images and audio. It is not an AI model, and it has no built-in connectors. The original [pocketcontext](https://github.com/pocketcontext-labs/pocketcontext) repository is archived at 0.24.x. To move a 0.24.x project, follow the [upgrade runbook](https://github.com/pocketcontext-labs/pocketcontext-atlas/blob/v0.27.2/docs/upgrades.md).
 
 The [Atlas page](https://www.pocketcontext.com/atlas/) has a setup prompt, and the [guide](https://www.pocketcontext.com/atlas/guide/) covers MCP clients. Details are in the [0.27.2 README](https://github.com/pocketcontext-labs/pocketcontext-atlas/blob/v0.27.2/README.md) and the [data model](https://github.com/pocketcontext-labs/pocketcontext-atlas/blob/v0.27.2/docs/data-model.md). For questions, use the [issue tracker](https://github.com/pocketcontext-labs/pocketcontext-atlas/issues).
+
+## PocketContext Forms
+
+Build conversational one-question-at-a-time forms with 9 screen types, 9 strict-CSP respondent themes, raster image uploads, live multi-viewport preview, and iframe embeds. Responses save incrementally on every step so you see completion rates and where respondents drop off, with CSV export and portable `drop-backup/v1` ZIP backups.
+
+The public respondent runner (`/f/{slug}`) is isolated from the owner workspace and carries zero admin or authentication code. Your AI agents can draft, edit, publish, and query responses over MCP OAuth 2.1, CLI, or read-only SQL with immutable event logs.
+
+Details are in the [0.1.3 README](https://github.com/pocketcontext-labs/pocketcontext-forms/blob/v0.1.3/README.md) and the [data model](https://github.com/pocketcontext-labs/pocketcontext-forms/blob/v0.1.3/docs/data-model.md). For questions, use the [Forms issue tracker](https://github.com/pocketcontext-labs/pocketcontext-forms/issues).
 
 [Website](https://www.pocketcontext.com/) · [PocketContext for business](https://business.pocketcontext.com/) · [LinkedIn](https://www.linkedin.com/company/pocketcontext)
