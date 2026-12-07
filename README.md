@@ -5,7 +5,7 @@
 `profile/assets/social-card.png` is the website's social card, copied from `pocketcontext-website/public/social-card.png`; the profile no longer displays it.
 `profile/assets/logo.png` is the organization avatar, rendered at 512×512 from `pocketcontext-website/public/logo.svg`.
 
-Keep the overview concise and consistent with the product website. Pin each product's claims and setup links to its own release: currently PocketContext Atlas 0.27.2, PocketContext Crew 0.47.1, PocketContext Forms 0.2.1, PocketContext Drop 0.35.0, pocketcontext-core 0.4.1 and pocketcontext-template 0.6.0. PocketContext is the family name; the earlier `pocketcontext` repository is archived at 0.24.x. Link to each product's repository for technical setup and current limitations; do not describe unreleased working-tree changes as released features.
+Keep the overview concise and consistent with the product website. Pin each product's claims and setup links to its own release: currently PocketContext Atlas 0.27.2, PocketContext Crew 0.47.1, PocketContext Forms 0.3.0, PocketContext Drop 0.35.0, pocketcontext-core 0.4.1 and pocketcontext-template 0.6.0. PocketContext is the family name; the earlier `pocketcontext` repository is archived at 0.24.x. Link to each product's repository for technical setup and current limitations; do not describe unreleased working-tree changes as released features.
 
 Present Crew as a separate, single-owner, self-hosted workspace for shared notes and tasks for your agents, with human review. External tools run the agents, and the owner performs external actions. Link to https://www.pocketcontext.com/crew for its overview and the Crew repository for installation, not to an existing owner's instance as a public signup service.
 

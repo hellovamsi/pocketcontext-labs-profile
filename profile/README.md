@@ -32,7 +32,7 @@ PocketContext is a stack for made-to-measure applications. One prompt becomes on
 | [pocketcontext-template](https://github.com/pocketcontext-labs/pocketcontext-template) | [0.6.0](https://github.com/pocketcontext-labs/pocketcontext-template/releases/tag/v0.6.0) | A complete working app that your coding agent renames and reshapes around your data model, then proves with its own checks. |
 | [PocketContext Crew](https://github.com/pocketcontext-labs/pocketcontext-crew) | [0.47.1](https://github.com/pocketcontext-labs/pocketcontext-crew/releases/tag/v0.47.1) | A workplace for your AI team: shared notes, a task board and your final say. |
 | [PocketContext Atlas](https://github.com/pocketcontext-labs/pocketcontext-atlas) | [0.27.2](https://github.com/pocketcontext-labs/pocketcontext-atlas/releases/tag/v0.27.2) | A knowledge base where every claim cites its evidence. Formerly PocketContext. |
-| [PocketContext Forms](https://github.com/pocketcontext-labs/pocketcontext-forms) | [0.2.1](https://github.com/pocketcontext-labs/pocketcontext-forms/releases/tag/v0.2.1) | Conversational forms, themes and responses in one binary, with an isolated public runner, drop-off analytics, CSV export, MCP tools and portable backups. |
+| [PocketContext Forms](https://github.com/pocketcontext-labs/pocketcontext-forms) | [0.3.0](https://github.com/pocketcontext-labs/pocketcontext-forms/releases/tag/v0.3.0) | Conversational and classic forms, custom themes, filtered responses, Connect & MCP OAuth 2.1, and portable backups in one binary. |
 | [PocketContext Drop](https://github.com/pocketcontext-labs/pocketcontext-drop) | [0.35.0](https://github.com/pocketcontext-labs/pocketcontext-drop/releases/tag/v0.35.0) | Hosting for Crew, Atlas, Forms and developer apps, with one-shot developer deploys, owner-only private log tails, toggleable waitlist or open email sign-in, soft per-account app limits, `drop/v2` generic guest contract, and portable backups. |
 
 ## Why one binary
@@ -74,10 +74,10 @@ The [Atlas page](https://www.pocketcontext.com/atlas/) has a setup prompt, and t
 
 ## PocketContext Forms
 
-Build conversational one-question-at-a-time forms with 9 screen types, 9 strict-CSP respondent themes, raster image uploads, live multi-viewport preview, and iframe embeds. Responses save incrementally on every step so you see completion rates and where respondents drop off, with CSV export and portable `drop-backup/v1` ZIP backups.
+Build conversational (one question at a time) or classic (all questions on one screen) forms with 11 screen types, 9 strict-CSP respondent themes plus custom colors, raster image uploads, live multi-viewport preview, and seamless iframe embeds. Responses save incrementally or in one step with a cross-form filtered All Responses view, completion rates and drop-off analytics, CSV export, and portable `drop-backup/v1` ZIP backups.
 
-The public respondent runner (`/f/{slug}`) is isolated from the owner workspace and carries zero admin or authentication code. Your AI agents can draft, edit, publish, and query responses over MCP OAuth 2.1, CLI, or read-only SQL with immutable event logs.
+The public respondent runner (`/f/{slug}`) is isolated from the owner workspace and carries zero admin or authentication code. Connect AI agents from the built-in Connect & MCP view (`#/connect`) over MCP OAuth 2.1, CLI, or read-only SQL with immutable event logs.
 
-Details are in the [0.2.1 README](https://github.com/pocketcontext-labs/pocketcontext-forms/blob/v0.2.1/README.md) and the [data model](https://github.com/pocketcontext-labs/pocketcontext-forms/blob/v0.2.1/docs/data-model.md). For questions, use the [Forms issue tracker](https://github.com/pocketcontext-labs/pocketcontext-forms/issues).
+Details are in the [0.3.0 README](https://github.com/pocketcontext-labs/pocketcontext-forms/blob/v0.3.0/README.md) and the [data model](https://github.com/pocketcontext-labs/pocketcontext-forms/blob/v0.3.0/docs/data-model.md). For questions, use the [Forms issue tracker](https://github.com/pocketcontext-labs/pocketcontext-forms/issues).
 
 [Website](https://www.pocketcontext.com/) · [PocketContext for business](https://business.pocketcontext.com/) · [LinkedIn](https://www.linkedin.com/company/pocketcontext)
