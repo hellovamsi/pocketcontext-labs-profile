@@ -30,7 +30,7 @@ PocketContext is a stack for made-to-measure applications. One prompt becomes on
 | [pocketcontext-template](https://github.com/pocketcontext-labs/pocketcontext-template) | [0.5.0](https://github.com/pocketcontext-labs/pocketcontext-template/releases/tag/v0.5.0) | A complete working app that your coding agent renames and reshapes around your data model, then proves with its own checks. |
 | [PocketContext Crew](https://github.com/pocketcontext-labs/pocketcontext-crew) | [0.47.1](https://github.com/pocketcontext-labs/pocketcontext-crew/releases/tag/v0.47.1) | A workplace for your AI team: shared notes, a task board and your final say. |
 | [PocketContext Atlas](https://github.com/pocketcontext-labs/pocketcontext-atlas) | [0.27.1](https://github.com/pocketcontext-labs/pocketcontext-atlas/releases/tag/v0.27.1) | A knowledge base where every claim cites its evidence. Formerly PocketContext. |
-| [PocketContext Drop](https://github.com/pocketcontext-labs/pocketcontext-drop) | [0.32.0](https://github.com/pocketcontext-labs/pocketcontext-drop/releases/tag/v0.32.0) | Invite-only hosting for Crew, Atlas and developer apps, with manifest-based resource defaults, `drop/v2` generic guest contract, manifest-driven federated Drop sign-in (`identity_login_v1`), and paid backups. |
+| [PocketContext Drop](https://github.com/pocketcontext-labs/pocketcontext-drop) | [0.33.0](https://github.com/pocketcontext-labs/pocketcontext-drop/releases/tag/v0.33.0) | Invite-only hosting for Crew, Atlas and developer apps, with standardized Drop emails, rich catalog descriptions, configurable negative credit allowance, `drop/v2` generic guest contract, and paid backups. |
 
 ## Why one binary
 
