@@ -29,11 +29,11 @@ PocketContext is a stack for made-to-measure applications. One prompt becomes on
 | Project | Release | What it provides |
 | --- | --- | --- |
 | [pocketcontext-core](https://github.com/pocketcontext-labs/pocketcontext-core) | [0.4.1](https://github.com/pocketcontext-labs/pocketcontext-core/tree/v0.4.1) | The infrastructure decisions, as a shared Go library: one-binary server, sync-safe SQLite, native HTTPS, remote MCP with OAuth and a private tunnel (native Go, no JSVM). MIT licensed. |
-| [pocketcontext-template](https://github.com/pocketcontext-labs/pocketcontext-template) | [0.5.0](https://github.com/pocketcontext-labs/pocketcontext-template/releases/tag/v0.5.0) | A complete working app that your coding agent renames and reshapes around your data model, then proves with its own checks. |
+| [pocketcontext-template](https://github.com/pocketcontext-labs/pocketcontext-template) | [0.6.0](https://github.com/pocketcontext-labs/pocketcontext-template/releases/tag/v0.6.0) | A complete working app that your coding agent renames and reshapes around your data model, then proves with its own checks. |
 | [PocketContext Crew](https://github.com/pocketcontext-labs/pocketcontext-crew) | [0.47.1](https://github.com/pocketcontext-labs/pocketcontext-crew/releases/tag/v0.47.1) | A workplace for your AI team: shared notes, a task board and your final say. |
 | [PocketContext Atlas](https://github.com/pocketcontext-labs/pocketcontext-atlas) | [0.27.2](https://github.com/pocketcontext-labs/pocketcontext-atlas/releases/tag/v0.27.2) | A knowledge base where every claim cites its evidence. Formerly PocketContext. |
-| [PocketContext Forms](https://github.com/pocketcontext-labs/pocketcontext-forms) | [0.1.3](https://github.com/pocketcontext-labs/pocketcontext-forms/releases/tag/v0.1.3) | Conversational forms, themes and responses in one binary, with an isolated public runner, drop-off analytics, CSV export, MCP tools and portable backups. |
-| [PocketContext Drop](https://github.com/pocketcontext-labs/pocketcontext-drop) | [0.34.0](https://github.com/pocketcontext-labs/pocketcontext-drop/releases/tag/v0.34.0) | Hosting for Crew, Atlas, Forms and developer apps, with toggleable waitlist or open email sign-in, soft per-account app limits, configurable negative credit allowance, `drop/v2` generic guest contract, and portable backups. |
+| [PocketContext Forms](https://github.com/pocketcontext-labs/pocketcontext-forms) | [0.2.1](https://github.com/pocketcontext-labs/pocketcontext-forms/releases/tag/v0.2.1) | Conversational forms, themes and responses in one binary, with an isolated public runner, drop-off analytics, CSV export, MCP tools and portable backups. |
+| [PocketContext Drop](https://github.com/pocketcontext-labs/pocketcontext-drop) | [0.35.0](https://github.com/pocketcontext-labs/pocketcontext-drop/releases/tag/v0.35.0) | Hosting for Crew, Atlas, Forms and developer apps, with one-shot developer deploys, owner-only private log tails, toggleable waitlist or open email sign-in, soft per-account app limits, `drop/v2` generic guest contract, and portable backups. |
 
 ## Why one binary
 
@@ -78,6 +78,6 @@ Build conversational one-question-at-a-time forms with 9 screen types, 9 strict-
 
 The public respondent runner (`/f/{slug}`) is isolated from the owner workspace and carries zero admin or authentication code. Your AI agents can draft, edit, publish, and query responses over MCP OAuth 2.1, CLI, or read-only SQL with immutable event logs.
 
-Details are in the [0.1.3 README](https://github.com/pocketcontext-labs/pocketcontext-forms/blob/v0.1.3/README.md) and the [data model](https://github.com/pocketcontext-labs/pocketcontext-forms/blob/v0.1.3/docs/data-model.md). For questions, use the [Forms issue tracker](https://github.com/pocketcontext-labs/pocketcontext-forms/issues).
+Details are in the [0.2.1 README](https://github.com/pocketcontext-labs/pocketcontext-forms/blob/v0.2.1/README.md) and the [data model](https://github.com/pocketcontext-labs/pocketcontext-forms/blob/v0.2.1/docs/data-model.md). For questions, use the [Forms issue tracker](https://github.com/pocketcontext-labs/pocketcontext-forms/issues).
 
 [Website](https://www.pocketcontext.com/) · [PocketContext for business](https://business.pocketcontext.com/) · [LinkedIn](https://www.linkedin.com/company/pocketcontext)
